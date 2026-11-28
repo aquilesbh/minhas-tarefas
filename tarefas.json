@@ -1292,6 +1292,13 @@
       "name": "Retorno medico - 10:15",
       "day": 27,
       "lastRun": "2026-11"
+    },
+    {
+      "id": "1795869098512_2dt8z",
+      "type": "conta",
+      "name": "Celular Mãe",
+      "day": 10,
+      "lastRun": null
     }
   ]
 }
