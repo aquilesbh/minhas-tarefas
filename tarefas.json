@@ -1181,6 +1181,18 @@
       "text": "quinto andar",
       "done": false,
       "createdAt": 1796817956167
+    },
+    {
+      "id": "1796817957907_nk36h",
+      "text": "balanço",
+      "done": false,
+      "createdAt": 1796817957907
+    },
+    {
+      "id": "1796817967139_6azbk",
+      "text": "loja de neves",
+      "done": false,
+      "createdAt": 1796817967139
     }
   ],
   "recurring": [
