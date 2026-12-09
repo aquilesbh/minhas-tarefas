@@ -1193,6 +1193,12 @@
       "text": "loja de neves",
       "done": false,
       "createdAt": 1796817967139
+    },
+    {
+      "id": "1796819117612_hayeu",
+      "text": "lote julio de castilho",
+      "done": false,
+      "createdAt": 1796819117612
     }
   ],
   "recurring": [
