@@ -1224,6 +1224,12 @@
       "text": "Gastar um tempo com os padrões de locação.",
       "done": false,
       "createdAt": 1796906561717
+    },
+    {
+      "id": "1796933138051_mvpbn",
+      "text": "separar email de locação com de venda",
+      "done": false,
+      "createdAt": 1796933138052
     }
   ],
   "recurring": [
