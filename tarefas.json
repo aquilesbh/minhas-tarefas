@@ -1211,6 +1211,13 @@
       "text": "4- Contrato de prestação de chaves.",
       "done": false,
       "createdAt": 1796852339403
+    },
+    {
+      "id": "1796906508493_zqcxa",
+      "text": "Pagar: Celular Mãe",
+      "done": false,
+      "createdAt": 1796906508493,
+      "urgent": true
     }
   ],
   "recurring": [
@@ -1334,7 +1341,7 @@
       "type": "conta",
       "name": "Celular Mãe",
       "day": 10,
-      "lastRun": null
+      "lastRun": "2026-12"
     }
   ]
 }
