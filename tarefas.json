@@ -1260,6 +1260,13 @@
       "text": "Dilei, Julio de Castilho",
       "done": false,
       "createdAt": 1797534166463
+    },
+    {
+      "id": "1797593066040_4048v",
+      "text": "Pagar: Cartao de credito NU",
+      "done": false,
+      "createdAt": 1797593066040,
+      "urgent": true
     }
   ],
   "recurring": [
@@ -1362,7 +1369,7 @@
       "type": "conta",
       "name": "Cartao de credito NU",
       "day": 18,
-      "lastRun": "2026-11"
+      "lastRun": "2026-12"
     },
     {
       "id": "1794401994435_b99fq",
