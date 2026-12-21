@@ -1264,7 +1264,7 @@
     {
       "id": "1797593066040_4048v",
       "text": "Pagar: Cartao de credito NU",
-      "done": false,
+      "done": true,
       "createdAt": 1797593066040,
       "urgent": true
     },
