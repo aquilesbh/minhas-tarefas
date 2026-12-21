@@ -1285,6 +1285,12 @@
       "text": "Conta de quantos cada um vendeu, captou, participou da venda",
       "done": false,
       "createdAt": 1797857136488
+    },
+    {
+      "id": "1797857418906_d2vqo",
+      "text": "cob de aluguel da Kelle",
+      "done": false,
+      "createdAt": 1797857419127
     }
   ],
   "recurring": [
