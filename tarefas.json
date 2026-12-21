@@ -1291,6 +1291,12 @@
       "text": "cob de aluguel da Kelle",
       "done": false,
       "createdAt": 1797857419127
+    },
+    {
+      "id": "1797887000443_9pehv",
+      "text": "Fazer recibo pagamento",
+      "done": false,
+      "createdAt": 1797887000444
     }
   ],
   "recurring": [
