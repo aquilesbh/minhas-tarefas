@@ -1279,6 +1279,12 @@
       "text": "Levar impressora",
       "done": false,
       "createdAt": 1797798549691
+    },
+    {
+      "id": "1797857136488_ldi8k",
+      "text": "Conta de quantos cada um vendeu, captou, participou da venda",
+      "done": false,
+      "createdAt": 1797857136488
     }
   ],
   "recurring": [
