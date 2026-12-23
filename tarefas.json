@@ -1297,6 +1297,12 @@
       "text": "Fazer recibo pagamento",
       "done": false,
       "createdAt": 1797887000444
+    },
+    {
+      "id": "1798043601134_sf0g5",
+      "text": "Organizar as contas a pagar.",
+      "done": false,
+      "createdAt": 1798043601135
     }
   ],
   "recurring": [
